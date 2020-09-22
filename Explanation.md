@@ -10,4 +10,4 @@
 
 **- Can you edit it?**
 
-Oh... no. If you don't want the code I wrote, let me know through'Issue'!
+Oh... no. If you don't want the code I wrote, let me know through'[Issue](https://github.com/Chahaneum/C-/issues)'!
